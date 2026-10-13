@@ -1,0 +1,1 @@
+Icon Restyle · [Repository](https://github.com/didactika/moodle-local_iconrestyle) · [Issues](https://github.com/didactika/moodle-local_iconrestyle/issues) · [Changelog](https://github.com/didactika/moodle-local_iconrestyle/blob/main/CHANGELOG.md)
