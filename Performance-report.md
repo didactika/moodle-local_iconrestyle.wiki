@@ -54,22 +54,22 @@ one it creates, which makes building thousands of them take hours and has nothin
 | Measure | Default dataset | Large dataset | Budget |
 |---|---:|---:|---:|
 | chain 1 database reads | 0 | 0 | 0 |
-| chain 1 microseconds per page | 7.91 | 7.295 | 1,000 |
+| chain 1 microseconds per page | 0.982 | 0.957 | 1,000 |
 | chain 4 database reads | 0 | 0 | 0 |
-| chain 4 microseconds per page | 21.548 | 22.127 | 1,000 |
+| chain 4 microseconds per page | 1.391 | 1.302 | 1,000 |
 | chain 8 database reads | 0 | 0 | 0 |
-| chain 8 microseconds per page | 21.48 | 21.174 | 1,000 |
+| chain 8 microseconds per page | 1.269 | 1.273 | 1,000 |
 
-### B-02 A page whose revisions are not cached
+### B-02 A page whose revisions and chain are not cached
 
 | Measure | Default dataset | Large dataset | Budget |
 |---|---:|---:|---:|
 | chain 1 database reads | 1 | 1 | 1 |
-| chain 1 milliseconds | 0.844 | 0.858 | 25 |
+| chain 1 milliseconds | 0.714 | 0.837 | 25 |
 | chain 4 database reads | 1 | 1 | 1 |
-| chain 4 milliseconds | 1.84 | 1.734 | 25 |
+| chain 4 milliseconds | 2.171 | 2.087 | 25 |
 | chain 8 database reads | 1 | 1 | 1 |
-| chain 8 milliseconds | 1.833 | 1.885 | 25 |
+| chain 8 milliseconds | 2.007 | 1.91 | 25 |
 
 ### B-03 The stylesheet of a page
 
@@ -114,9 +114,9 @@ one it creates, which makes building thousands of them take hours and has nothin
 
 | Measure | Default dataset | Large dataset | Budget |
 |---|---:|---:|---:|
-| disabled microseconds per page | 1.358 | 1.323 |  |
-| enabled microseconds per page | 25.292 | 25.076 | 1,000 |
-| enabled over disabled, microseconds | 23.934 | 23.752 | 1,000 |
+| disabled microseconds per page | 1.162 | 1.367 |  |
+| enabled microseconds per page | 3.013 | 3.38 | 1,000 |
+| enabled over disabled, microseconds | 1.851 | 2.012 | 1,000 |
 
 ### B-06 Importing a package one line at a time
 
@@ -131,20 +131,23 @@ one it creates, which makes building thousands of them take hours and has nothin
 
 ## What it says
 
-- **A page costs nothing when the cache is warm.** B-01: no database read and 7 to 22 microseconds, for a page with one stylesheet
-  or with the longest chain of nine, on a site with 5,000 courses as on one with 150. The work depends on the contexts on the
-  path of the page, not on the size of the site.
-- **A cold page costs one query.** B-02: one database read and under two milliseconds.
+- **A page costs nothing when the cache is warm.** B-01: no database read and 1 to 1.4 microseconds to find the stylesheet of a
+  page, for one stylesheet or for the longest chain of nine, on a site with 5,000 courses as on one with 150. A page reads one
+  cache entry, the chain of its context path, however deep the path is; before that entry existed it read the revision of
+  every context of the path, which took 22 microseconds for a deep path.
+- **A cold page costs one query.** B-02: with neither the revisions nor the chain in the cache, one database read and about two
+  milliseconds, and the next pages read the entry that this one wrote.
 - **A stylesheet is compiled once.** B-03: a hit is read from the cache in 0.07 ms; after a purge, 101 requests for the longest
   chain compile its nine stylesheets nine times, not 909. Warming every stylesheet of the large site, 409 of them, takes 3.5
   seconds and leaves no page with a database read.
 - **Compiling is cheap.** B-04: 500 rules in 5 ms and 2,000 in 22 ms, 400 KB and 1.6 MB of CSS. The stylesheet that a site may
   hold, 150 of the heaviest rules, is 120 KB against the cap of 256 KB.
 - **The catalogue** of 821 icons is built in 11 ms once per code version and read from the cache in a few microseconds.
-- **What the plugin adds to a page** is 24 to 26 microseconds over the 1.3 of a page that has the plugin disabled, against a budget
-  of 1,000.
+- **What the plugin adds to a page** is about 2 microseconds (3.0 to 3.4 in all, against 1.2 to 1.4 of a page that has the plugin
+  disabled), where it was 24 to 26 before the chain of a path was kept as one entry; the budget is 1,000. The entries are dropped
+  whenever a revision changes and expire after an hour.
 - **No cache entry is left behind.** Each context keeps exactly one compiled stylesheet, however many times it was saved.
-- **Importing is streaming.** B-06: 20,000 rules in 55 seconds (366 rules per second) added 2.7 MB to the peak memory of the
+- **Importing is streaming.** B-06: 20,000 rules in 56 seconds (358 rules per second) added 2.6 MB to the peak memory of the
   process, against a budget of 64 MB, and none was left out. The rate falls as the site has more contexts with rules, because each
   batch raises the revision of each stylesheet it touches; the memory does not depend on the size of the package.
 
