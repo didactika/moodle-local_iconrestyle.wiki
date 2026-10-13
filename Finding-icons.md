@@ -10,15 +10,14 @@ needs every word you type.
 
 ## Filters
 
-Press **Filters** next to the search. The button shows a round badge with the number of filters that are on, and the panel
-opens below it.
+Press **Filters** next to the search. The button shows a round badge on its corner with the number of filters that are on, so it does not grow when you apply one, and the panel opens below it.
 
 ![The filters panel](https://raw.githubusercontent.com/wiki/didactika/moodle-local_iconrestyle/images/filters.png)
 
 | № | Part | What it is for |
 |---|---|---|
 | 1 | Header | The title of the panel. |
-| 2 | Clear icon | Clears every filter at once. It is dimmed while no filter is on. |
+| 2 | Reload icon | The circular arrow of Moodle. It resets every filter at once and is dimmed while no filter is on. |
 | 3 | Chips | The options of a section. Pass the pointer over one and it lifts and takes the accent colour, so you can see which one a click will turn on; a chip that is on shows a check mark. |
 | 4 | **Sort by** | A list with the order of the grid. |
 
@@ -26,7 +25,7 @@ The sections, from the top:
 
 | Section | Narrows to |
 |---|---|
-| **Type** | Font icons, image icons or activities. |
+| **Type** | Font icons, image icons (every image that Moodle can show, from core, its subsystems, the plugins and the themes, in any format Moodle serves) or activities. |
 | **Status** | Customised, not customised, or sharing a glyph. |
 | **Sort by** | Catalogue order, name, component, or customised first. |
 | **What it customises** | Icons that have colours, shape and border, spacing and size, rotation, skew and flips, effects, a replacement icon, or a look limited to some pages or regions. An icon must have all you choose. |

@@ -17,7 +17,7 @@ from **Site administration → Appearance → Icon Restyle → Icon designer**.
 | 6 | Save status | *All changes saved*, *Saving…* or *Could not save*. Changes are saved on their own, a moment after you stop changing a control. |
 | 7 | Undo and redo | Ctrl+Z and Ctrl+Y. They also undo what a copy did, in one step. |
 | 8 | **⋯** menu | Undo, redo, **Export all customisations** and **Import customisations**. |
-| 9 | The grid | Every icon that can be customised. Only the rows you can see are drawn, so a catalogue of thousands of icons opens as fast as a short one. |
+| 9 | The grid | Every icon that can be customised, among them every image icon that Moodle can show. While the designer loads, grey blocks hold the place of the bar and of the icons. Only the rows you can see are drawn, so a catalogue of thousands of icons opens as fast as a short one. |
 | 10 | A card | One icon. See below. |
 
 ### The menu
@@ -61,8 +61,7 @@ the bottom, **Remove this customisation** deletes the look of this icon in the p
 
 ## On a small screen
 
-The designer follows Moodle's own responsive layout. On a phone the grid goes first and the editing panel appears below it, the
-toolbar wraps to several rows, and the filters panel uses the whole width.
+The designer follows the room it has, not the size of the window. On a phone, or when a drawer of Moodle (the blocks, the bookmarks) is open and leaves the content narrow, the grid goes first and the editing panel appears below it, the toolbar wraps to several rows, and the filters panel uses the whole width.
 
 ![The designer on a phone](https://raw.githubusercontent.com/wiki/didactika/moodle-local_iconrestyle/images/mobile.png)
 
