@@ -16,6 +16,14 @@ find the icons you want to reach.
 
 ![Copying a look](https://raw.githubusercontent.com/wiki/didactika/moodle-local_iconrestyle/images/copy-look.png)
 
+| № | Part | What it is for |
+|---|---|---|
+| 1 | The bar | Says which look is being copied (*Copy the look of core:a/setting to…*) and how many icons are chosen. |
+| 2 | **What to copy** | One chip for each part of a look. Turn a chip on to copy that part and off to leave it alone. Pass the pointer over a chip and it lifts, so you can see which one a click will change. |
+| 3 | **All shown** | Chooses every icon that the search and the filters leave visible. |
+| 4 | **Copy** | Applies the look to the icons chosen. It stays dimmed until at least one icon and one part are chosen. |
+| 5 | Cross | Leaves the choice without changing anything. **Esc** does the same. |
+
 An icon of an image kind that gets a colour fetches its own file so it can be coloured; this happens by itself.
 
 ## Copy one colour mode to another

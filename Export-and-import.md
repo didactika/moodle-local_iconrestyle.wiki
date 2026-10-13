@@ -15,6 +15,8 @@ no personal data.
 
 ![Choosing the icons to export](https://raw.githubusercontent.com/wiki/didactika/moodle-local_iconrestyle/images/select-export.png)
 
+The bar is the one described in [Finding icons](Finding-icons): 1 the bar, 2 the count, 3 **All shown**, 4 **None** and 5 **Export**.
+
 A message says how many rules were left out and why. A rule is left out when its place cannot be named: an activity without an
 id number, for example.
 
@@ -25,13 +27,14 @@ id number, for example.
 
 ![Reviewing a package before importing it](https://raw.githubusercontent.com/wiki/didactika/moodle-local_iconrestyle/images/import-review.png)
 
-   - A summary: how many icons, rules and artwork files the package holds.
-   - **How to import**: **Add to what the site has** adds the rules of the package and changes the ones that already exist, and
-     every other rule stays; **Replace what the site has** makes the site have exactly the rules of the package.
-   - **Choose what to import**: every icon of the package with how many rules it has and a badge, *New*, *Replaces yours* or
-     *Cannot be imported*. Search the list, and use **All shown**, **Only new** and **None**.
-   - A live report of what the button would do for the choice made: rules that would be added, changed or removed, and the
-     reasons a rule would be left out.
+   | № | Part | What it is for |
+   |---|---|---|
+   | 1 | Summary | How many icons, rules and artwork files the package holds. |
+   | 2 | **How to import** | **Add to what the site has** adds the rules of the package and changes the ones that already exist, and every other rule stays; **Replace what the site has** makes the site have exactly the rules of the package. |
+   | 3 | Search | Narrows the list of icons of the package. |
+   | 4 | **All shown**, **Only new**, **None** | Choose in one click: every icon the search leaves, only those that do not exist on the site yet, or nothing. |
+   | 5 | The list | Every icon of the package with how many rules it has and a badge: *New*, *Replaces yours* or *Cannot be imported*. Tick the ones to import. |
+   | 6 | Report | What the button would do for the choice made: rules that would be added, changed or removed, and the reasons a rule would be left out. |
 3. Press **Import**. Only then is anything changed.
 
 With some icons chosen, **Replace** only replaces those icons; the other icons of the site stay as they are. With every icon

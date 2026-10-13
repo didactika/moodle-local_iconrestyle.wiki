@@ -10,11 +10,25 @@ Press a chip to edit the look of that place, and the cross on a chip removes it.
 
 ![The places of an icon](https://raw.githubusercontent.com/wiki/didactika/moodle-local_iconrestyle/images/places.png)
 
+| № | Part | What it is for |
+|---|---|---|
+| 1 | The chips | One chip for each place where the icon has a look, with **Everywhere** always first. The chip of the look you are editing is highlighted; its cross removes the look of that place. The number on the **Places** tab says how many there are. |
+| 2 | **Add places** | Opens the window that asks where the new look applies. |
+
+When your site has colour modes, a third button copies this look to the other mode (see below).
+
 ## Add places
 
 Press **Add places**. The modal asks:
 
 ![Adding places](https://raw.githubusercontent.com/wiki/didactika/moodle-local_iconrestyle/images/places-modal.png)
+
+| № | Part | What it is for |
+|---|---|---|
+| 1 | **Where** | The kind of place: whole site, categories, courses or activities, and the list to choose from. |
+| 2 | **Only on these pages** and **Only in these parts of the page** | Boxes that limit the look to some kinds of page and some regions. Leave them empty for every page and every part. |
+| 3 | **Start from the current look** | The new place starts as a copy of the look you are editing. |
+| 4 | **Cancel** | Closes the window and adds nothing. |
 
 | Question | Answer |
 |---|---|

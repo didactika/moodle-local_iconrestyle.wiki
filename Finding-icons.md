@@ -15,6 +15,15 @@ opens below it.
 
 ![The filters panel](https://raw.githubusercontent.com/wiki/didactika/moodle-local_iconrestyle/images/filters.png)
 
+| № | Part | What it is for |
+|---|---|---|
+| 1 | Header | The title of the panel. |
+| 2 | Clear icon | Clears every filter at once. It is dimmed while no filter is on. |
+| 3 | Chips | The options of a section. Pass the pointer over one and it lifts and takes the accent colour, so you can see which one a click will turn on; a chip that is on shows a check mark. |
+| 4 | **Sort by** | A list with the order of the grid. |
+
+The sections, from the top:
+
 | Section | Narrows to |
 |---|---|
 | **Type** | Font icons, image icons or activities. |
@@ -33,7 +42,7 @@ Because the panel only shows a number, many filters never take room away from th
 
 ## Choose several icons
 
-Press **Select** in the toolbar. Every customised icon gets a round box:
+Press **Select** in the toolbar. Every customised icon gets a round box, and a bar appears under the grid:
 
 - Click a card to choose it. **Shift+click** chooses everything between two clicks.
 - **All shown** chooses every icon that the search and the filters leave visible. **None** clears the choice.
@@ -41,6 +50,17 @@ Press **Select** in the toolbar. Every customised icon gets a round box:
 - Leave with the cross or with **Esc**; nothing changes until you press the action button.
 
 ![Choosing icons to export](https://raw.githubusercontent.com/wiki/didactika/moodle-local_iconrestyle/images/select-export.png)
+
+| № | Part | What it is for |
+|---|---|---|
+| 1 | The bar | Says what the choice is for (*Choose the icons to export*) and holds its actions. |
+| 2 | Count | How many icons are chosen, such as *5 chosen*. |
+| 3 | **All shown** | Chooses every icon that the search and the filters leave visible. |
+| 4 | **None** | Clears the choice. |
+| 5 | **Export** | Downloads a package with only the icons chosen. See [Export and import](Export-and-import). |
+
+When your site has colour modes the bar also has a button with a half-filled circle: it copies the looks of the chosen icons to
+another colour mode (see [Copying looks](Copying-looks)). The cross on the right leaves the choice.
 
 A useful pattern: filter first (for example *Status → Customised* and *Component → mod_forum*), then press **All shown**
 and export or copy exactly those icons.
