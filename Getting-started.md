@@ -7,7 +7,7 @@
    **Site administration → Appearance → Icon Restyle**.
 3. Wait a moment while the catalogue loads. Every icon that can be customised appears as a card.
 
-![The designer when it opens](https://raw.githubusercontent.com/wiki/didactika/moodle-local_iconrestyle/images/designer-overview.png)
+![The designer when it opens](https://raw.githubusercontent.com/wiki/didactika/moodle-local_iconrestyle/images/designer.png)
 
 ## Change your first icon
 

@@ -5,7 +5,7 @@ without writing code. You choose an icon in a grid, change its colour, its shape
 it with a file of your own, and every page of the site shows it. A change can apply to the whole site or only to a category,
 a course or an activity, to some kinds of page or some parts of a page, and to one colour mode of Moodle.
 
-![The icon designer](https://raw.githubusercontent.com/wiki/didactika/moodle-local_iconrestyle/images/designer-overview.png)
+![The icon designer](https://raw.githubusercontent.com/wiki/didactika/moodle-local_iconrestyle/images/designer.png)
 
 ## How to read this manual
 
